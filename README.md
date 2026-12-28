@@ -54,14 +54,14 @@
 Mở PowerShell trong thư mục chứa file rồi chạy lệnh sau, thay đúng tên file:
 
 ```powershell
-Get-FileHash .\Zalforce-Setup-27.0.1.exe -Algorithm SHA256
+Get-FileHash .\Zalforce-Setup-27.0.2.exe -Algorithm SHA256
 ```
 
 </details>
 
 ### Cập nhật
 
-Từ bản 27.0.0, Zalforce tìm bản mới khi mở ứng dụng và mỗi 4 giờ, rồi tự tải về. Bản mới được cài khi bạn bấm **Khởi động lại & cài đặt**, hoặc khi bạn thoát hẳn ứng dụng.
+Từ bản 27.0.2, Zalforce tìm bản mới khi mở ứng dụng và mỗi giờ, rồi tự tải về. Muốn kiểm tra ngay, bấm **Kiểm tra cập nhật** cạnh số phiên bản ở góc trên. Bản mới được cài khi bạn bấm **Khởi động lại & cài đặt**, hoặc khi bạn thoát hẳn ứng dụng.
 
 ## Dùng thử và kích hoạt
 

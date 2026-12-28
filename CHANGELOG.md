@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## 27.0.2 (28/12/2026)
+
+### Mới
+- Nút "Kiểm tra cập nhật" cạnh số phiên bản, hiện tiến độ tải và chuyển thành nút cập nhật khi xong.
+- Tự kiểm tra bản mới mỗi giờ và khi mở lại cửa sổ, thay vì 4 giờ một lần.
+
 ## 27.0.1 (28/12/2026)
 
 ### Sửa lỗi
