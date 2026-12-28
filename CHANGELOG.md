@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 27.0.4 (28/12/2026)
+
+### Bảo mật
+- Zalforce tự kiểm tra các file của mình khi chạy. Nếu file bị thay đổi, ứng dụng báo rồi đóng lại; tải lại bộ cài và cài đè là dùng tiếp, dữ liệu giữ nguyên.
+
 ## 27.0.3 (28/12/2026)
 
 ### Mới

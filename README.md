@@ -54,7 +54,7 @@
 Mở PowerShell trong thư mục chứa file rồi chạy lệnh sau, thay đúng tên file:
 
 ```powershell
-Get-FileHash .\Zalforce-Setup-27.0.3.exe -Algorithm SHA256
+Get-FileHash .\Zalforce-Setup-27.0.4.exe -Algorithm SHA256
 ```
 
 </details>
@@ -88,6 +88,13 @@ Không. Ứng dụng dừng ở màn hình kích hoạt, dữ liệu trên máy 
 <summary><b>Đổi máy hoặc cài lại Windows thì sao?</b></summary>
 
 Mã gắn với từng máy. Đổi máy hoặc cài lại Windows thường làm mã máy thay đổi, khi đó bạn gửi mã máy mới để được hỗ trợ.
+
+</details>
+
+<details>
+<summary><b>Ứng dụng báo "Bản cài Zalforce trên máy này đã bị thay đổi" thì làm gì?</b></summary>
+
+Từ bản 27.0.4, Zalforce tự kiểm tra các file của mình khi chạy. Thông báo này hiện khi một file của ứng dụng đã bị sửa hoặc hỏng. Hãy tải lại bộ cài từ [trang phát hành](https://github.com/Kienduoc/zalforce/releases/latest) rồi cài đè. Dữ liệu, tài khoản đã đăng nhập và mã kích hoạt được giữ nguyên.
 
 </details>
 
