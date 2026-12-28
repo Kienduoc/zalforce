@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 27.0.1 (28/12/2026)
+
+### Sửa lỗi
+- Kho ứng dụng tải và cài được trở lại, không còn báo "Redirect was cancelled".
+
 ## 27.0.0 (28/12/2026)
 
 ### Thêm

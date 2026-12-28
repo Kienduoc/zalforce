@@ -37,7 +37,7 @@
 | Kết nối | KiotViet, Sapo, Haravan, Nhanh.vn, Pancake POS, SePay, Casso, webhook và API |
 
 > [!NOTE]
-> Bản 27.0.0 chưa có WhatsApp và Instagram. Giao diện có tiếng Việt, tiếng Anh và tiếng Trung giản thể.
+> Bản 27 chưa có WhatsApp và Instagram. Giao diện có tiếng Việt, tiếng Anh và tiếng Trung giản thể.
 
 ## Cài đặt
 
@@ -54,7 +54,7 @@
 Mở PowerShell trong thư mục chứa file rồi chạy lệnh sau, thay đúng tên file:
 
 ```powershell
-Get-FileHash .\Zalforce-Setup-27.0.0.exe -Algorithm SHA256
+Get-FileHash .\Zalforce-Setup-27.0.1.exe -Algorithm SHA256
 ```
 
 </details>
