@@ -54,7 +54,7 @@
 Mở PowerShell trong thư mục chứa file rồi chạy lệnh sau, thay đúng tên file:
 
 ```powershell
-Get-FileHash .\Zalforce-Setup-27.0.2.exe -Algorithm SHA256
+Get-FileHash .\Zalforce-Setup-27.0.3.exe -Algorithm SHA256
 ```
 
 </details>

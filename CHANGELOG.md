@@ -1,5 +1,19 @@
 # Lịch sử thay đổi
 
+## 27.0.3 (28/12/2026)
+
+### Mới
+- Cài đặt → Nhân viên có nút "Nhập từ Excel": tải file mẫu, điền mỗi dòng một người, tạo tối đa 200 nhân viên một lần. Nhóm và tài khoản chat ghi riêng cho từng người.
+- Ô để trống tên đăng nhập hoặc mật khẩu thì Zalforce tự tạo. Dòng sai được báo lý do trước khi tạo.
+- Tạo xong tải được file tài khoản, có sẵn tin đăng nhập để gửi từng nhân viên.
+- Màn Task có ô tìm kiếm theo mã, tên việc, mô tả, bình luận, tên file, dự án, người phụ trách và ngày. Gõ không dấu vẫn tìm được.
+
+### Sửa lỗi
+- Khi mở workspace khác, tin nhắn của tài khoản trong workspace đó hiện lên ngay và lưu đúng nơi. Trước đây tin bị lưu vào workspace mặc định và không hiện.
+- "Mở trong thư mục" mở đúng nơi đã lưu file. File chưa có trên máy thì Zalforce tự tải rồi mở thư mục.
+- Nhấn thẻ file thì tải thẳng vào Zalforce, không mở trình duyệt.
+- Hai file trùng tên nhận trong cùng một ngày không còn mở nhầm nội dung của nhau.
+
 ## 27.0.2 (28/12/2026)
 
 ### Mới
