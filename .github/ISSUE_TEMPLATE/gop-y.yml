@@ -1,0 +1,13 @@
+name: Góp ý tính năng
+description: Đề xuất tính năng hoặc cải tiến
+title: "[Góp ý] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: viec-can-lam
+    attributes: { label: Bạn đang cần làm việc gì }
+    validations: { required: true }
+  - type: textarea
+    id: de-xuat
+    attributes: { label: Bạn muốn Zalforce hỗ trợ thế nào }
+    validations: { required: true }

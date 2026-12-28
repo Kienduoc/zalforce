@@ -1,0 +1,24 @@
+name: Báo lỗi
+description: Có thứ gì đó chạy không đúng
+title: "[Lỗi] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Trang này công khai. Đừng đăng mã kích hoạt, mã máy, tin nhắn hay thông tin khách hàng.
+  - type: input
+    id: phien-ban
+    attributes: { label: Phiên bản Zalforce, placeholder: "27.0.0" }
+    validations: { required: true }
+  - type: dropdown
+    id: windows
+    attributes: { label: Hệ điều hành, options: [Windows 11, Windows 10] }
+    validations: { required: true }
+  - type: textarea
+    id: cac-buoc
+    attributes: { label: Các bước gây ra lỗi, placeholder: "1. Mở...\n2. Bấm..." }
+    validations: { required: true }
+  - type: textarea
+    id: ket-qua
+    attributes: { label: Bạn mong đợi gì và thực tế ra sao }
+    validations: { required: true }
