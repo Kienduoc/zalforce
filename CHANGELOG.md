@@ -1,5 +1,15 @@
 # Lịch sử thay đổi
 
+## 27.0.5 (29/12/2026)
+
+### Mới
+- Gói Miễn phí thay cho dùng thử 30 ngày: dùng không giới hạn thời gian với 3 tài khoản chat, 3 nhân viên, 30 việc đang mở và 300 lượt AI mỗi tháng. Ứng dụng luôn mở được, dữ liệu giữ nguyên.
+- Gói Pro bằng mã kích hoạt: lượt AI và số việc không giới hạn, số tài khoản chat và nhân viên theo mã. Mã đã cấp trước đây vẫn dùng được; hết hạn thì máy trở về gói Miễn phí.
+- Cửa sổ Gói và bản quyền hiện mức đã dùng của từng giới hạn. Máy có nhiều tài khoản hơn gói thì chọn tài khoản giữ kết nối tại đây; tài khoản còn lại tạm dừng, không bị xóa.
+- Trợ lý AI báo khi đã dùng 80% và 100% số lượt miễn phí của tháng.
+- Máy đã cài Zalforce trước ngày 05/01/2027 vẫn dùng đầy đủ tính năng đủ 30 ngày như cũ, sau đó chuyển sang gói Miễn phí.
+- Bộ cài hiển thị [điều khoản sử dụng](EULA.md) trước khi cài. Xem lại bất cứ lúc nào ở Cài đặt → Giới thiệu.
+
 ## 27.0.4 (28/12/2026)
 
 ### Bảo mật

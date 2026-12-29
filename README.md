@@ -9,12 +9,12 @@
 [![Phiên bản](https://img.shields.io/github/v/release/Kienduoc/zalforce?label=phi%C3%AAn%20b%E1%BA%A3n&color=0b57f0)](https://github.com/Kienduoc/zalforce/releases/latest)
 [![Ngày phát hành](https://img.shields.io/github/release-date/Kienduoc/zalforce?label=ph%C3%A1t%20h%C3%A0nh&color=0b57f0)](https://github.com/Kienduoc/zalforce/releases)
 ![Windows 10/11 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0b57f0)
-![Dùng thử 30 ngày](https://img.shields.io/badge/d%C3%B9ng%20th%E1%BB%AD-30%20ng%C3%A0y-1f9d3a)
+![Có gói Miễn phí](https://img.shields.io/badge/g%C3%B3i-Mi%E1%BB%85n%20ph%C3%AD%20%7C%20Pro-1f9d3a)
 
 [**Tải bản mới nhất**](https://github.com/Kienduoc/zalforce/releases/latest) ·
 [Tính năng](#tính-năng) ·
 [Cài đặt](#cài-đặt) ·
-[Kích hoạt](#dùng-thử-và-kích-hoạt) ·
+[Gói](#gói-miễn-phí-và-gói-pro) ·
 [Dữ liệu](#dữ-liệu-và-quyền-riêng-tư) ·
 [Hỏi đáp](#hỏi-đáp) ·
 [Liên hệ](#liên-hệ)
@@ -63,11 +63,15 @@ Get-FileHash .\Zalforce-Setup-27.0.4.exe -Algorithm SHA256
 
 Từ bản 27.0.2, Zalforce tìm bản mới khi mở ứng dụng và mỗi giờ, rồi tự tải về. Muốn kiểm tra ngay, bấm **Kiểm tra cập nhật** cạnh số phiên bản ở góc trên. Bản mới được cài khi bạn bấm **Khởi động lại & cài đặt**, hoặc khi bạn thoát hẳn ứng dụng.
 
-## Dùng thử và kích hoạt
+## Gói Miễn phí và gói Pro
 
-![Bốn bước: cài và dùng thử 30 ngày, gửi mã máy, nhận mã kích hoạt, dán mã và dùng tiếp](assets/kich-hoat.png)
+![Gói Miễn phí: 3 tài khoản chat, 3 nhân viên, 30 việc đang mở, 300 lượt AI mỗi tháng. Gói Pro: tài khoản và nhân viên theo mã, việc và lượt AI không giới hạn. Ba bước lấy mã Pro: gửi mã máy, nhận mã, dán vào ứng dụng](assets/goi.png)
 
-Mỗi máy cần một mã riêng, kể cả máy của nhân viên. Mở **Cài đặt → Giới thiệu → Thanh toán & kích hoạt** để lấy mã máy và nhập mã kích hoạt.
+Từ bản 27.0.5, cài xong là dùng được gói Miễn phí, không giới hạn thời gian và không cần đăng ký. Bốn con số trong hình là giới hạn của gói này; các tính năng còn lại dùng như nhau ở cả hai gói. Trợ lý AI chạy bằng khóa của chính bạn tại nhà cung cấp AI, nên phí AI do nhà cung cấp đó tính.
+
+Gói Pro mở giới hạn bằng mã kích hoạt. Mỗi máy cần một mã riêng. Bấm huy hiệu gói ở góc trên, hoặc mở **Cài đặt → Giới thiệu → Thanh toán & kích hoạt**, để xem mức đã dùng, lấy mã máy và nhập mã.
+
+Máy nhân viên mở workspace của máy chủ thì số tài khoản chat, nhân viên và công việc tính theo gói của máy chủ. Điều khoản sử dụng đầy đủ nằm ở [EULA.md](EULA.md).
 
 ## Dữ liệu và quyền riêng tư
 
@@ -78,9 +82,23 @@ Zalforce không gửi thống kê sử dụng. Một số tài nguyên giao di�
 ## Hỏi đáp
 
 <details>
-<summary><b>Hết 30 ngày thì dữ liệu có mất không?</b></summary>
+<summary><b>Hết hạn Pro thì dữ liệu có mất không?</b></summary>
 
-Không. Ứng dụng dừng ở màn hình kích hoạt, dữ liệu trên máy giữ nguyên và mở lại được sau khi nhập mã.
+Không. Máy trở về gói Miễn phí, ứng dụng vẫn mở và dữ liệu giữ nguyên. Nếu máy đang có nhiều tài khoản chat hơn giới hạn, bạn chọn tài khoản nào tiếp tục kết nối; các tài khoản còn lại tạm dừng nhận và gửi tin, tin nhắn cũ vẫn xem được, và chạy lại khi có mã mới.
+
+</details>
+
+<details>
+<summary><b>Tôi đang dùng thử 30 ngày ở bản cũ thì sao?</b></summary>
+
+Máy đã chạy Zalforce lần đầu trước ngày 05/01/2027 vẫn dùng đầy đủ tính năng đủ 30 ngày, sau đó chuyển sang gói Miễn phí. Mã kích hoạt đã cấp vẫn dùng được đến hết hạn.
+
+</details>
+
+<details>
+<summary><b>300 lượt AI được tính thế nào?</b></summary>
+
+Mỗi lần Zalforce gọi trợ lý AI và nhận được trả lời là một lượt, kể cả trả lời tự động và quét công việc từ nhóm chat. Số lượt tính theo tháng dương lịch, về 0 vào ngày 1. Ứng dụng báo khi dùng tới 240 lượt và khi hết 300 lượt.
 
 </details>
 
